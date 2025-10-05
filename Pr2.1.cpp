@@ -20,7 +20,7 @@ int main()
     cout << "m = "; cin >> m;
     cout << "n = "; cin >> n;
 
-    z1 = ((cos(m) - cos(n)) * (cos(m) - cos(n))) - ((sin(m) - sin(n)) * (sin(m) - sin(n))); //a12
+    //z1 = ((cos(m) - cos(n)) * (cos(m) - cos(n))) - ((sin(m) - sin(n)) * (sin(m) - sin(n))); //a12
 
     z2 = -4 * (sin((m - n) / 2) * cos(m + n)); //b12
 
