@@ -25,7 +25,7 @@ int main()
     z2 = -4 * (sin((m - n) / 2) * cos(m + n)); //b12
 
     cout << endl;
-    cout << "z1 = " << z1 << endl; //a13
+    //cout << "z1 = " << z1 << endl; //a13
     cout << "z2 = " << z2 << endl; //b13
 
     cin.get();
